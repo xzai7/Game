@@ -1,0 +1,6 @@
+{
+  "name": "Number Guessing Engine",
+  "description": "A refactored, high-performance Number Guessing Game featuring an O(1) state-machine engine, unbiased CSPRNG, live binary-search entropy visualizer, CLI mode, and scalability benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
